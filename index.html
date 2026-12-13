@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Mihlali</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#f4cf7a}a:hover{color:#ffe3a3}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.15;transform:scale(.5)}}
+@keyframes drift{from{transform:translateY(0)}to{transform:translateY(-240px)}}
+@keyframes shoot{0%{transform:translate(0,0) rotate(24deg);opacity:0}5%{opacity:1}22%{transform:translate(520px,230px) rotate(24deg);opacity:0}100%{opacity:0}}
+@keyframes flicker{0%,100%{transform:scale(1) rotate(-3deg)}35%{transform:scale(.86,1.16) rotate(4deg)}70%{transform:scale(1.08,.92) rotate(-1deg)}}
+@keyframes glow{0%,100%{opacity:.25}50%{opacity:.6}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-16px) rotate(1deg)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes smoke{from{opacity:.8;transform:translateY(0)}to{opacity:0;transform:translateY(-46px)}}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:1}100%{transform:translateY(560px) rotate(540deg);opacity:0}}
+.star{animation:twinkle 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.sky{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 40px 60px,#ffffff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 160px 190px,#ffe3a3 50%,transparent 51%),radial-gradient(1px 1px at 110px 120px,#c9c2f0 50%,transparent 51%);background-size:240px 240px;top:0;bottom:-240px;animation:drift 18s linear infinite;opacity:.7}
+.shoot{position:absolute;width:140px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#ffffff);opacity:0;animation:shoot 6s ease-in infinite}
+.flame{animation:flicker .5s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.halo{animation:glow 1.6s ease-in-out infinite}
+.cake{animation:float 4s ease-in-out infinite}
+.bulb{animation:blink 1.2s ease-in-out infinite}
+.smoke{animation:smoke 1.8s ease-out infinite}
+.confetti{position:absolute;top:0;width:10px;height:16px;border-radius:2px;animation:fall 3.2s linear infinite;pointer-events:none}
+@media (prefers-reduced-motion: reduce){.star,.sky,.shoot,.flame,.halo,.cake,.bulb,.smoke,.confetti{animation:none}}
+.date-btn{font:inherit;font-weight:700;font-size:20px;min-height:56px;padding:0 44px;border-radius:999px;cursor:pointer}
+#yesBtn{position:absolute;left:50%;top:50%;transform:translate(-118%,-50%);background:#f4cf7a;color:#16163a;border:none;z-index:2;transition:transform .25s ease}
+#noBtn{position:absolute;left:50%;top:50%;transform:translate(18%,-50%);background:transparent;color:#f4cf7a;border:2px solid #f4cf7a;z-index:3;transition:left .18s ease,top .18s ease,transform .18s ease;white-space:nowrap}
+#yesOverlay{position:fixed;inset:0;z-index:9999;background:rgba(15,16,48,.95);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;overflow:hidden}
+#yesOverlay[hidden]{display:none}
+.yes-particle{position:absolute;bottom:-50px;opacity:0;pointer-events:none;animation-name:yesRise;animation-timing-function:linear;animation-fill-mode:backwards}
+@keyframes yesRise{0%{transform:translateY(0) rotate(0deg);opacity:0}10%{opacity:1}100%{transform:translateY(-115vh) rotate(340deg);opacity:0}}
+.yes-heart{width:110px;height:110px;fill:#f7a8c0;filter:drop-shadow(0 10px 30px rgba(247,168,192,.55));animation:yesBeat 1.2s ease-in-out infinite}
+@keyframes yesBeat{0%,100%{transform:scale(1)}25%{transform:scale(1.12)}40%{transform:scale(1)}60%{transform:scale(1.08)}}
+.yes-pop{animation:yesPop 1s ease-out both}
+@keyframes yesPop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media (prefers-reduced-motion: reduce){.yes-particle,.yes-heart,.yes-pop{animation:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="background: #0f1030; color: #f3efff; font-family: 'Manrope', sans-serif; overflow: hidden">
+
+<section style="position: relative; padding: 120px 24px; text-align: center; overflow: hidden">
+<div class="sky" aria-hidden="true"></div>
+<div class="shoot" aria-hidden="true" style="top: 40px; left: 8%"></div>
+<div class="shoot" aria-hidden="true" style="top: 120px; left: 48%; animation-delay: 2.5s"></div>
+<div class="shoot" aria-hidden="true" style="top: 260px; left: 2%; animation-delay: 4.2s"></div>
+<svg viewBox="0 0 1280 620" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%">
+<g fill="#ffe3a3"><circle class="star" style="animation-delay: -0.37s" cx="90" cy="80" r="3"></circle><circle class="star" style="animation-delay: -0.74s" cx="230" cy="220" r="2"></circle><circle class="star" style="animation-delay: -1.11s" cx="150" cy="440" r="3"></circle><circle class="star" style="animation-delay: -1.48s" cx="340" cy="90" r="2"></circle><circle class="star" style="animation-delay: -1.85s" cx="420" cy="540" r="2"></circle><circle class="star" style="animation-delay: -2.22s" cx="880" cy="70" r="3"></circle><circle class="star" style="animation-delay: -0.19s" cx="1010" cy="250" r="2"></circle><circle class="star" style="animation-delay: -0.56s" cx="1180" cy="130" r="3"></circle><circle class="star" style="animation-delay: -0.93s" cx="1120" cy="470" r="2"></circle><circle class="star" style="animation-delay: -1.30s" cx="820" cy="560" r="3"></circle><circle class="star" style="animation-delay: -0.67s" cx="640" cy="40" r="2"></circle></g>
+<path d="M90 80L230 220L150 440M880 70L1010 250L1180 130" fill="none" stroke="#6d6aa8" stroke-width="1"></path>
+</svg>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 28px">
+<p style="margin: 0; font-size: 18px; color: #c9c2f0">On a night like this, the stars are showing off for you</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(60px, 10vw, 132px); line-height: 1">Happy Birthday,<br><span style="font-style: italic; color: #f4cf7a">Mihlali</span></h1>
+<a href="#wish" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; border-radius: 999px; background: #f4cf7a; color: #16163a; font-weight: 700; text-decoration: none">Make a wish</a>
+</div>
+</section>
+
+<section id="wish" style="position: relative; overflow: hidden; padding: 80px 24px; display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center; background: #191a45">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px">Your birthday cake</h2>
+<div data-show="blown" style="display:none">
+<div aria-hidden="true"><div class="confetti" style="left: 3%; background: #f4cf7a; animation-delay: -0.00s"></div><div class="confetti" style="left: 9%; background: #f7a8c0; animation-delay: -0.71s"></div><div class="confetti" style="left: 15%; background: #9ee7ff; animation-delay: -1.42s"></div><div class="confetti" style="left: 22%; background: #c7f59b; animation-delay: -2.13s"></div><div class="confetti" style="left: 28%; background: #f4cf7a; animation-delay: -2.84s"></div><div class="confetti" style="left: 34%; background: #f7a8c0; animation-delay: -0.35s"></div><div class="confetti" style="left: 40%; background: #9ee7ff; animation-delay: -1.06s"></div><div class="confetti" style="left: 46%; background: #c7f59b; animation-delay: -1.77s"></div><div class="confetti" style="left: 53%; background: #f4cf7a; animation-delay: -2.48s"></div><div class="confetti" style="left: 59%; background: #f7a8c0; animation-delay: -3.19s"></div><div class="confetti" style="left: 65%; background: #9ee7ff; animation-delay: -0.70s"></div><div class="confetti" style="left: 71%; background: #c7f59b; animation-delay: -1.41s"></div><div class="confetti" style="left: 77%; background: #f4cf7a; animation-delay: -2.12s"></div><div class="confetti" style="left: 84%; background: #f7a8c0; animation-delay: -2.83s"></div><div class="confetti" style="left: 90%; background: #9ee7ff; animation-delay: -0.34s"></div><div class="confetti" style="left: 96%; background: #c7f59b; animation-delay: -1.05s"></div></div>
+</div>
+<svg class="cake" viewBox="0 0 360 300" role="img" aria-label="Birthday cake with three candles for Mihlali" style="width: 100%; max-width: 420px; overflow: visible">
+<g data-show="lit">
+<g class="halo" fill="#ffcf5c" opacity="0.4"><circle cx="120" cy="50" r="34"></circle><circle cx="180" cy="34" r="34"></circle><circle cx="240" cy="50" r="34"></circle></g>
+<g fill="#ffcf5c"><path class="flame" d="M120 30C138 52 134 70 120 70C106 70 102 52 120 30Z"></path><path class="flame" style="animation-delay: -0.17s" d="M180 14C198 36 194 54 180 54C166 54 162 36 180 14Z"></path><path class="flame" style="animation-delay: -0.33s" d="M240 30C258 52 254 70 240 70C226 70 222 52 240 30Z"></path></g>
+</g>
+<g fill="#c9c2f0"><rect x="113" y="74" width="14" height="66" rx="4"></rect><rect x="173" y="58" width="14" height="82" rx="4"></rect><rect x="233" y="74" width="14" height="66" rx="4"></rect></g>
+<rect x="70" y="140" width="220" height="70" rx="18" fill="#f7a8c0"></rect>
+<rect x="40" y="205" width="280" height="80" rx="18" fill="#e47c9f"></rect>
+<g fill="#fff4f5"><circle cx="90" cy="205" r="14"></circle><circle cx="135" cy="205" r="14"></circle><circle cx="180" cy="205" r="14"></circle><circle cx="225" cy="205" r="14"></circle><circle cx="270" cy="205" r="14"></circle></g>
+<g><circle class="bulb" style="animation-delay: -0.0s" cx="60" cy="262" r="6" fill="#ffe3a3"></circle><circle class="bulb" style="animation-delay: -0.2s" cx="100" cy="250" r="6" fill="#9ee7ff"></circle><circle class="bulb" style="animation-delay: -0.4s" cx="140" cy="262" r="6" fill="#c7f59b"></circle><circle class="bulb" style="animation-delay: -0.6s" cx="180" cy="250" r="6" fill="#ffe3a3"></circle><circle class="bulb" style="animation-delay: -0.8s" cx="220" cy="262" r="6" fill="#9ee7ff"></circle><circle class="bulb" style="animation-delay: -1.0s" cx="260" cy="250" r="6" fill="#c7f59b"></circle><circle class="bulb" style="animation-delay: -1.2s" cx="300" cy="262" r="6" fill="#ffe3a3"></circle></g>
+<g data-show="blown" style="display:none">
+<g fill="none" stroke="#c9c2f0" stroke-width="4" stroke-linecap="round"><path class="smoke" d="M120 68C108 56 132 48 120 34"></path><path class="smoke" style="animation-delay: -0.6s" d="M180 52C168 40 192 32 180 18"></path><path class="smoke" style="animation-delay: -1.2s" d="M240 68C228 56 252 48 240 34"></path></g>
+</g>
+</svg>
+<button id="blow" type="button" style="min-height: 52px; padding: 0 32px; border-radius: 999px; border: 2px solid #f4cf7a; background: transparent; color: #f4cf7a; font: inherit; font-weight: 700; font-size: 18px; cursor: pointer">Blow out the candles</button>
+<div data-show="blown" style="display:none">
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 32px; color: #f4cf7a">Wish sent, Mihlali. I will do my best to make it come true.</p>
+</div>
+</section>
+
+<section style="max-width: 1040px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 340px; min-width: 0"><!-- PHOTO 1: photo1.jpg is the picture of the two of you, saved next to this file -->
+<div style="position: relative; overflow: hidden; width: 100%; aspect-ratio: 9 / 16; border-radius: 24px; background: #2c2d66; display: flex; align-items: center; justify-content: center; color: #f3efff; font-weight: 700">Mihlali and me<img src="photo1.jpg" alt="Mihlali and me together" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div></div>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px">You are my favourite light</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.8; color: #d9d4f7">Mihlali, out of every person in this big busy world, you are the one I look for. Thank you for being calm when I am not, and joy when I need it.</p>
+</div>
+</section>
+
+<section style="max-width: 1040px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 32px; text-align: center">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px">Moments I keep</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: start">
+<!-- PHOTO 2: photo2.jpg is your favourite memory, saved next to this file -->
+<div style="position: relative; overflow: hidden; width: 100%; aspect-ratio: 3 / 4; border-radius: 24px; background: #2c2d66; display: flex; align-items: center; justify-content: center; color: #f3efff; font-weight: 700">A favourite memory<img src="photo2.jpg" alt="A favourite memory with Mihlali at the beach" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<!-- PHOTO 3: photo3.jpg is Mihlali just being herself, saved next to this file -->
+<div style="position: relative; overflow: hidden; width: 100%; aspect-ratio: 2 / 3; border-radius: 24px; background: #2c2d66; display: flex; align-items: center; justify-content: center; color: #f3efff; font-weight: 700">Just you, being you<img src="photo3.jpg" alt="Mihlali, just being herself" onerror="this.remove()" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+</div>
+</section>
+
+<section style="max-width: 760px; margin: 0 auto; padding: 0 24px 96px; display: flex; flex-direction: column; gap: 28px; text-align: center">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px">For you, Mihlali</h2>
+<p style="margin: 0; font-size: 19px; line-height: 1.9; color: #d9d4f7">I love you in a way that is hard to explain with big words. It is in the small things. Your voice when you are happy, your laugh when something is not even that funny, and the way you make a normal day feel special just by being in it.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.9; color: #d9d4f7">I love every version of you. The strong you, the soft you, the you who is tired and quiet, and the you who is full of energy and smiling at me. Whatever kind of day you are having, I want to be the person sitting next to you through it.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.9; color: #d9d4f7">When I picture my future, you are right there in it. I see us laughing together, growing together, and still choosing each other every single day. You are not just my girlfriend, Mihlali. You are my favourite person, my peace, and my home.</p>
+<p style="margin: 0; font-size: 19px; line-height: 1.9; color: #d9d4f7">Today is your birthday, but loving you is something I get to celebrate every day. I hope you always know how beautiful you are to me, inside and out, and how grateful I am that you are mine.</p>
+</section>
+
+<section style="position: relative; overflow: hidden; padding: 96px 24px; text-align: center; background: #191a45">
+<p style="margin: 0 0 18px; font-size: 18px; color: #c9c2f0">One more question, Mihlali</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(42px, 8vw, 68px); line-height: 1.15">Will you go on a <span style="font-style: italic; color: #f4cf7a">date</span> with me?</h2>
+<p style="margin: 22px auto 0; max-width: 560px; font-size: 18px; line-height: 1.8; color: #d9d4f7">I already know the answer I want. Press Yes when you are ready.</p>
+
+<div id="dateButtons" style="position: relative; height: 210px; max-width: 600px; margin: 28px auto 0">
+<button id="yesBtn" class="date-btn" type="button">Yes</button>
+<button id="noBtn" class="date-btn" type="button">No</button>
+</div>
+
+<p id="dateHint" aria-live="polite" style="margin: 6px auto 0; min-height: 28px; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; color: #f4cf7a"></p>
+</section>
+
+<footer style="padding: 72px 24px; text-align: center; background: #191a45; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 40px">I love you to the furthest star and back, Mihlali</footer>
+</div>
+<div id="yesOverlay" role="dialog" aria-label="Mihlali said yes" hidden>
+<div id="yesParticles" aria-hidden="true" style="position:absolute;inset:0;overflow:hidden"></div>
+<div class="yes-pop" style="position:relative;max-width:680px">
+<svg class="yes-heart" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M16,28.261c0,0-14-7.926-14-17.046c0-9.356,13.159-10.399,14-0.454c1.011-9.938,14-8.903,14,0.454 C30,20.335,16,28.261,16,28.261z"/></svg>
+<h2 style="margin:24px 0 16px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(38px,7vw,64px);line-height:1.15;color:#f3efff">You just made me<br><span style="font-style:italic;color:#f4cf7a">the happiest man</span></h2>
+<p style="margin:0;font-size:20px;line-height:1.8;color:#d9d4f7">I knew you would say yes, Mihlali. I love you, and I cannot wait for our date.</p>
+<p style="margin:22px 0 0;font-size:15px;color:#c9c2f0">Tap anywhere to close</p>
+</div>
+</div>
+<script>
+// Blow out the candles, or light them again
+var blown = false;
+var button = document.getElementById('blow');
+button.addEventListener('click', function () {
+  blown = !blown;
+  document.querySelectorAll('[data-show]').forEach(function (el) {
+    var show = el.getAttribute('data-show') === 'blown' ? blown : !blown;
+    el.style.display = show ? '' : 'none';
+  });
+  button.textContent = blown ? 'Light them again' : 'Blow out the candles';
+});
+
+// Ask Mihlali out. The No button runs away and never stays still to be clicked.
+var yesBtn = document.getElementById('yesBtn');
+var noBtn = document.getElementById('noBtn');
+var dateButtons = document.getElementById('dateButtons');
+var dateHint = document.getElementById('dateHint');
+var yesOverlay = document.getElementById('yesOverlay');
+var yesParticles = document.getElementById('yesParticles');
+var escapes = 0;
+var yesScale = 1;
+var noLabels = ['No', 'Are you sure?', 'Really sure?', 'Think again', 'Last chance', 'Nope', 'You missed me', 'Mihlali please', 'I will keep running'];
+
+function moveNoButton(event) {
+  if (event) {
+    event.preventDefault();
+    event.stopPropagation();
+  }
+  escapes += 1;
+  var maxX = Math.max(0, dateButtons.clientWidth - noBtn.offsetWidth);
+  var maxY = Math.max(0, dateButtons.clientHeight - noBtn.offsetHeight);
+  var x = Math.random() * maxX;
+  var y = Math.random() * maxY;
+  var turn = Math.round(Math.random() * 24 - 12);
+  var shrink = Math.max(0.55, 1 - escapes * 0.05);
+  noBtn.style.left = x + 'px';
+  noBtn.style.top = y + 'px';
+  noBtn.style.transform = 'rotate(' + turn + 'deg) scale(' + shrink + ')';
+  noBtn.textContent = noLabels[Math.min(escapes, noLabels.length - 1)];
+  yesScale = Math.min(1.35, yesScale + 0.06);
+  yesBtn.style.transform = 'translate(-118%,-50%) scale(' + yesScale + ')';
+  if (escapes === 1) {
+    dateHint.textContent = 'That button is shy. It does not want to be pressed.';
+  } else if (escapes === 4) {
+    dateHint.textContent = 'See? Yes is getting bigger. That is your answer.';
+  } else if (escapes === 8) {
+    dateHint.textContent = 'Okay, the No button has given up. Press Yes, Mihlali.';
+  }
+}
+
+noBtn.addEventListener('pointerenter', moveNoButton);
+noBtn.addEventListener('mouseenter', moveNoButton);
+noBtn.addEventListener('touchstart', moveNoButton, { passive: false });
+noBtn.addEventListener('focus', moveNoButton);
+noBtn.addEventListener('click', moveNoButton);
+
+function spawnYesParticles() {
+  yesParticles.innerHTML = '';
+  var symbols = ['♥', '★', '♥', '✨'];
+  var colors = ['#f4cf7a', '#f7a8c0', '#d4597a', '#c9c2f0', '#ffe3a3', '#ffffff'];
+  for (var i = 0; i < 48; i++) {
+    var piece = document.createElement('span');
+    piece.className = 'yes-particle';
+    piece.textContent = symbols[i % symbols.length];
+    piece.style.left = (Math.random() * 100) + '%';
+    piece.style.color = colors[Math.floor(Math.random() * colors.length)];
+    piece.style.fontSize = (18 + Math.random() * 26) + 'px';
+    piece.style.animationDelay = (Math.random() * 1.6) + 's';
+    piece.style.animationDuration = (3.5 + Math.random() * 3.5) + 's';
+    yesParticles.appendChild(piece);
+  }
+}
+
+yesBtn.addEventListener('click', function () {
+  yesOverlay.hidden = false;
+  document.body.style.overflow = 'hidden';
+  spawnYesParticles();
+});
+
+yesOverlay.addEventListener('click', function () {
+  yesOverlay.hidden = true;
+  document.body.style.overflow = '';
+  yesParticles.innerHTML = '';
+});
+</script>
+</body>
+</html>
